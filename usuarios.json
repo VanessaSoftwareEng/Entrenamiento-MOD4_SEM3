@@ -1,0 +1,22 @@
+[
+  {
+    "_id": 1,
+    "nombre": "Sofía Ramírez",
+    "correo": "sofia.ramirez@correo.com",
+    "pais": "Colombia",
+    "generos_favoritos": ["Drama", "Comedia", "Romance"],
+    "historial": [
+      { "contenido_id": 1, "fecha_visto": "2025-07-10T20:00:00Z", "progreso": 100 },
+      { "contenido_id": 2, "fecha_visto": "2025-07-15T18:30:00Z", "progreso": 90 }
+    ]
+  },
+  {
+    "_id": 2,
+    "nombre": "Luis Torres",
+    "correo": "luis.torres@correo.com",
+    "pais": "Argentina",
+    "generos_favoritos": ["Acción", "Ciencia Ficción"],
+    "historial": []
+  }
+]
+

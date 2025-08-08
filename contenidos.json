@@ -1,0 +1,34 @@
+[
+  {
+    "_id": 1,
+    "tipo": "película",
+    "titulo": "El Viaje Estelar",
+    "duracion": 145,
+    "anio": 2024,
+    "generos": ["Ciencia Ficción", "Aventura"],
+    "actores": ["Mariana López", "Carlos Pérez"],
+    "reseñas": [
+      { "usuario_id": 1, "puntuacion": 5, "comentario": "Increíble experiencia visual" }
+    ]
+  },
+  {
+    "_id": 2,
+    "tipo": "serie",
+    "titulo": "Historias de la Ciudad",
+    "duracion": 50,
+    "anio": 2023,
+    "generos": ["Drama", "Comedia"],
+    "actores": ["Ana Ruiz", "José Herrera"],
+    "reseñas": []
+  },
+  {
+    "_id": 3,
+    "tipo": "película",
+    "titulo": "Sombras del Pasado",
+    "duracion": 110,
+    "anio": 2020,
+    "generos": ["Thriller", "Suspenso"],
+    "actores": ["Laura Méndez", "Andrés Castillo"],
+    "reseñas": []
+  }
+]
